@@ -4,20 +4,43 @@
   padding: 0;
 }
 
-h1 {
+body {
   text-align: center;
-  font-family: "Arial", san-serif;
   margin: 20px;
+  font-family: "Roboto", sans-serif;
 }
 
 #grid-container {
   display: flex;
   flex-wrap: wrap;
-  width: 90vmin;
-  height: 90vmin;
+  width: 80vmin;
+  height: 80vmin;
   margin: 0 auto;
 }
 
 .grid-box {
   border: 0.5px solid grey;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vmin, 3.5rem);
+}
+
+button {
+  font-size: clamp(1rem, 2vmin, 1.5rem);
+  border: none;
+  border-radius: 0.3rem;
+  padding: 8px 16px;
+  margin: 10px 10px;
+  cursor: pointer;
+}
+
+#change-grid {
+  background-color: blue;
+  color: white;
+}
+
+#reset {
+  background: grey;
+  color: white;
 }
