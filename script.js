@@ -1,6 +1,6 @@
 const gridContainer = document.querySelector("#grid-container");
 let randomColor = `rgb(${Math.random() * 255}, ${Math.random() * 255}, ${Math.random() * 255})`;
-let divOpacity = 0.1;
+let divOpacity = 0;
 
 const resetBtn = document.querySelector("#reset");
 resetBtn.addEventListener("click", () => window.location.reload());
